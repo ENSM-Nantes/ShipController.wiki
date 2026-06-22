@@ -9,6 +9,8 @@ Also, you can take a regular box and cut all the holes.
 
 Connect all the buttons and potentiometers following the schema provided in "electronics" folder. You need to use Fritzing software to open it. Or you can follow this image:
 
+![Connections](https://github.com/ENSM-Nantes/ShipController/blob/main/wiki-images/electronics/connections.png)
+
 ## Transfer the code to your Arduino
 
 1. Install Arduino IDE if needed (you can found it [here](https://www.arduino.cc/en/software/)
